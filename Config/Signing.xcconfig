@@ -1,0 +1,12 @@
+// Your own signing settings go in Local.xcconfig, beside the README. Git ignores it.
+//
+//     DEVELOPMENT_TEAM = ABCDE12345
+//     BUNDLE_PREFIX = com.yourname
+//
+// The bundle ID is $(BUNDLE_PREFIX).HomeApp and the iCloud container is
+// iCloud.$(BUNDLE_PREFIX).HomeApp. The simulator needs neither setting.
+
+DEVELOPMENT_TEAM =
+BUNDLE_PREFIX = com.example
+
+#include? "../Local.xcconfig"

@@ -1,0 +1,4 @@
+ifaddr==0.2.0
+pyatv==0.18.0
+websockets==15.0.1
+zeroconf==0.148.0

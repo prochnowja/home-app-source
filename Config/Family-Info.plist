@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>NSLocalNetworkUsageDescription</key>
+    <string>Finds your Mac on your home network to show what’s playing on Apple TVs and HomePods.</string>
+    <key>NSLocationDefaultAccuracyReduced</key>
+    <true/>
+    <key>NSBonjourServices</key>
+    <array>
+        <string>_homeapp-media._tcp</string>
+    </array>
+</dict>
+</plist>
