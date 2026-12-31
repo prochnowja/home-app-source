@@ -41,6 +41,8 @@ Each run that works is also saved for F20 (room temperatures), one line in `Usag
 
 Make the shortcut on the Mac mini, signed in as the user the LaunchAgent runs for:
 
+Or start from [this shared shortcut](https://www.icloud.com/shortcuts/f0168fde00164af59c75127b847ceb88), name it **HomePod Climate**, and replace its HomePods and rooms with your own.
+
 1. For each room with a HomePod, add **Get the state of** with that HomePod's **Current Temperature**, and another for its **Current Humidity**. Each room's values must come from its own **Get the state of** actions.
 2. Add a **Dictionary** keyed by the room's exact name in the Home app. For each room, the value is a dictionary with `temp` (the temperature, in °C) and `humidity` (in %).
 3. End with **Stop and output** that dictionary.
